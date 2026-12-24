@@ -4,238 +4,794 @@
 
 <head>
 
-<meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Compass Candle Co. | Privacy Policy</title>
+  <meta name="description" content="Official website of Compass Candle Co. LLC.">
 
-<style>
+  <meta name="theme-color" content="#c90024">
 
-body {
+  <title>Compass Candle Co. LLC | Official Website</title>
 
-  font-family: Arial, sans-serif;
+  <style>
 
-  background: #f8f7f3;
+    :root {
 
-  color: #333;
+      --red: #c90024;
 
-  line-height: 1.7;
+      --dark-red: #99001b;
 
-  margin: 0;
+      --black: #171717;
 
-  padding: 30px 18px;
+      --white: #ffffff;
 
-}
+      --light: #f5f5f5;
 
-main {
+      --gray: #666666;
 
-  max-width: 800px;
+    }
 
-  margin: auto;
+    * {
 
-  background: white;
+      box-sizing: border-box;
 
-  padding: 35px;
+      margin: 0;
 
-  border-radius: 12px;
+      padding: 0;
 
-}
+    }
 
-h1, h2 { color: #34483e; }
+    body {
 
-h1 { letter-spacing: 2px; }
+      font-family: Arial, Helvetica, sans-serif;
 
-footer {
+      background: var(--white);
 
-  margin-top: 40px;
+      color: var(--black);
 
-  color: #777;
+      line-height: 1.6;
 
-  font-size: 13px;
+    }
 
-}
+    header {
 
-</style>
+      background: var(--red);
+
+      color: var(--white);
+
+      padding: 18px 7%;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      flex-wrap: wrap;
+
+      gap: 15px;
+
+    }
+
+    .brand {
+
+      font-size: 21px;
+
+      font-weight: 800;
+
+      letter-spacing: 1px;
+
+    }
+
+    nav {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 18px;
+
+    }
+
+    nav a {
+
+      color: var(--white);
+
+      text-decoration: none;
+
+      font-size: 14px;
+
+      font-weight: bold;
+
+    }
+
+    nav a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    .hero {
+
+      background: var(--black);
+
+      color: var(--white);
+
+      padding: 100px 7%;
+
+      text-align: center;
+
+      border-bottom: 8px solid var(--red);
+
+    }
+
+    .hero .eyebrow {
+
+      color: #ff526d;
+
+      font-size: 13px;
+
+      font-weight: bold;
+
+      letter-spacing: 3px;
+
+      text-transform: uppercase;
+
+      margin-bottom: 18px;
+
+    }
+
+    .hero h1 {
+
+      font-size: clamp(36px, 6vw, 62px);
+
+      line-height: 1.1;
+
+      margin-bottom: 22px;
+
+    }
+
+    .hero h1 span {
+
+      color: var(--red);
+
+    }
+
+    .hero p {
+
+      max-width: 700px;
+
+      margin: 0 auto 30px;
+
+      color: #eeeeee;
+
+      font-size: 17px;
+
+    }
+
+    .button {
+
+      display: inline-block;
+
+      background: var(--red);
+
+      color: var(--white);
+
+      padding: 13px 25px;
+
+      border-radius: 5px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+      margin: 5px;
+
+      transition: 0.2s;
+
+    }
+
+    .button:hover {
+
+      background: var(--dark-red);
+
+    }
+
+    .button-outline {
+
+      background: transparent;
+
+      border: 2px solid var(--white);
+
+    }
+
+    .button-outline:hover {
+
+      background: var(--white);
+
+      color: var(--black);
+
+    }
+
+    section {
+
+      padding: 70px 7%;
+
+    }
+
+    .section-heading {
+
+      text-align: center;
+
+      margin-bottom: 38px;
+
+    }
+
+    .section-heading h2 {
+
+      font-size: 32px;
+
+      margin-bottom: 10px;
+
+    }
+
+    .section-heading p {
+
+      color: var(--gray);
+
+      max-width: 650px;
+
+      margin: auto;
+
+    }
+
+    .about {
+
+      background: var(--light);
+
+      text-align: center;
+
+    }
+
+    .about-content {
+
+      max-width: 850px;
+
+      margin: auto;
+
+    }
+
+    .about-content p {
+
+      margin-bottom: 15px;
+
+    }
+
+    .features {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+      gap: 22px;
+
+      max-width: 1100px;
+
+      margin: auto;
+
+    }
+
+    .feature {
+
+      background: var(--white);
+
+      border: 1px solid #dddddd;
+
+      border-top: 5px solid var(--red);
+
+      border-radius: 7px;
+
+      padding: 25px;
+
+    }
+
+    .feature h3 {
+
+      margin-bottom: 10px;
+
+      font-size: 19px;
+
+    }
+
+    .feature p {
+
+      color: var(--gray);
+
+      font-size: 14px;
+
+    }
+
+    .developer {
+
+      background: var(--black);
+
+      color: var(--white);
+
+      text-align: center;
+
+    }
+
+    .developer .section-heading p {
+
+      color: #dddddd;
+
+    }
+
+    .developer .feature {
+
+      background: #242424;
+
+      color: var(--white);
+
+      border: 1px solid #444444;
+
+      border-top: 5px solid var(--red);
+
+    }
+
+    .developer .feature p {
+
+      color: #dddddd;
+
+    }
+
+    .developer-note {
+
+      max-width: 850px;
+
+      margin: 30px auto 0;
+
+      color: #dddddd;
+
+      font-size: 13px;
+
+    }
+
+    .legal {
+
+      background: var(--light);
+
+    }
+
+    .legal-links {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+      gap: 15px;
+
+      max-width: 1000px;
+
+      margin: auto;
+
+    }
+
+    .legal-links a {
+
+      background: var(--white);
+
+      padding: 20px;
+
+      border-left: 5px solid var(--red);
+
+      border-radius: 5px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    .legal-links a:hover {
+
+      color: var(--red);
+
+      transform: translateY(-2px);
+
+    }
+
+    .contact {
+
+      text-align: center;
+
+    }
+
+    .contact p {
+
+      margin: 10px 0;
+
+    }
+
+    .contact a {
+
+      color: var(--red);
+
+      font-weight: bold;
+
+      text-decoration: none;
+
+    }
+
+    footer {
+
+      background: var(--red);
+
+      color: var(--white);
+
+      padding: 28px 7%;
+
+      text-align: center;
+
+    }
+
+    footer p {
+
+      font-size: 13px;
+
+      margin: 5px 0;
+
+    }
+
+    footer a {
+
+      color: var(--white);
+
+      margin: 0 8px;
+
+      text-decoration: underline;
+
+    }
+
+    @media (max-width: 650px) {
+
+      header {
+
+        justify-content: center;
+
+        text-align: center;
+
+      }
+
+      nav {
+
+        justify-content: center;
+
+      }
+
+      .hero {
+
+        padding: 75px 6%;
+
+      }
+
+      section {
+
+        padding: 55px 6%;
+
+      }
+
+    }
+
+  </style>
 
 </head>
 
 <body>
 
-<main>
+  <header>
 
-<h1>COMPASS CANDLE CO.</h1>
+    <div class="brand">COMPASS CANDLE CO.</div>
 
-<p>Privacy Policy & Data Deletion Instructions</p>
+    <nav>
 
-<p>Last updated: December 18, 2026</p>
+      <a href="#home">Home</a>
 
-<h2>1. About Us</h2>
+      <a href="#about">About</a>
 
-<p>
+      <a href="#developer">Developer</a>
 
-Compass Candle Co. is a Louisiana-based small business.
+      <a href="#legal">Policies</a>
 
-This policy explains how information may be accessed and
+      <a href="#contact">Contact</a>
 
-processed through our business's Facebook and Instagram
+    </nav>
 
-integration and associated marketing automation tools.
+  </header>
 
-</p>
+  <main>
 
-<h2>2. Information We Access</h2>
+    <section class="hero" id="home">
 
-<p>
+      <div class="eyebrow">Compass Candle Co. LLC</div>
 
-Depending on the features enabled, our application may
+      <h1>Guided by Quality.<br><span>Driven by Innovation.</span></h1>
 
-access information associated with our Facebook Page and
+      <p>
 
-Instagram professional account, including account
+        Welcome to the official online home of Compass Candle Co. LLC.
 
-information, posts, comments, messages, advertising
+        Discover our brand, learn about our technology integrations,
 
-information, and advertising performance data.
+        and access important information about privacy, security,
 
-</p>
+        and our digital services.
 
-<h2>3. How We Use Information</h2>
+      </p>
 
-<p>
+      <a href="#about" class="button">Discover Our Company</a>
 
-Information is used to operate our business's social media
+      <a href="#legal" class="button button-outline">View Our Policies</a>
 
-accounts, schedule and publish content, manage customer
+    </section>
 
-interactions, respond to comments and messages, and
+    <section class="about" id="about">
 
-manage or review advertising campaigns.
+      <div class="section-heading">
 
-</p>
+        <h2>About Compass Candle Co.</h2>
 
-<h2>4. Third-Party Services</h2>
+        <p>Creativity, quality, and a commitment to building something meaningful.</p>
 
-<p>
+      </div>
 
-Our application may use services provided by Meta,
+      <div class="about-content">
 
-n8n, and configured artificial intelligence providers
+        <p>
 
-to perform automation and marketing functions.
+          Compass Candle Co. LLC is a business built around creating
 
-Information may be processed by these services as
+          memorable experiences through candles, fragrances, and
 
-necessary to provide those functions.
+          thoughtful branding.
 
-</p>
+        </p>
 
-<h2>5. Storage and Security</h2>
+        <p>
 
-<p>
+          We are also developing digital systems to improve how we
 
-Information may be temporarily or persistently processed
+          communicate with customers, manage our online presence,
 
-or stored by the services used in our automation system.
+          and operate our business.
 
-Access is limited to what is needed to operate the
+        </p>
 
-application. We take reasonable measures to protect
+        <p>
 
-information from unauthorized access.
+          Our goal is to combine the personal experience of our brand
 
-</p>
+          with modern technology while respecting customer privacy
 
-<h2>6. Information Sharing</h2>
+          and maintaining responsible data practices.
 
-<p>
+        </p>
 
-We do not sell personal information. Information may be
+      </div>
 
-processed by service providers involved in operating
+    </section>
 
-our application and social media integrations.
+    <section id="services">
 
-</p>
+      <div class="section-heading">
 
-<h2>7. Data Retention</h2>
+        <h2>What We Do</h2>
 
-<p>
+        <p>Our business combines products, customer relationships, and modern digital operations.</p>
 
-Information is retained only as long as necessary for
+      </div>
 
-business operations, service functionality, and applicable
+      <div class="features">
 
-legal requirements. Retention may also depend on the
+        <div class="feature">
 
-settings and policies of third-party services.
+          <h3>Fragrances & Candles</h3>
 
-</p>
+          <p>
 
-<h2>8. Your Privacy Rights</h2>
+            Creating and sharing candle and fragrance experiences
 
-<p>
+            that help make everyday moments memorable.
 
-You may contact us to ask questions about information
+          </p>
 
-associated with our application or request its deletion.
+        </div>
 
-</p>
+        <div class="feature">
 
-<h2>9. Data Deletion Instructions</h2>
+          <h3>Customer Communication</h3>
 
-<p>
+          <p>
 
-To request deletion of information associated with our
+            Building ways to communicate with customers,
 
-Facebook or Instagram application, email us using the
+            respond to inquiries, and provide helpful information.
 
-contact information below.
+          </p>
 
-</p>
+        </div>
 
-<p>
+        <div class="feature">
 
-Please include "Data Deletion Request" in the subject
+          <h3>Digital Innovation</h3>
 
-line and provide enough information for us to identify
+          <p>
 
-the relevant account or information.
+            Exploring responsible automation and technology
 
-</p>
+            to support business operations and online engagement.
 
-<p>
+          </p>
 
-We will review and process verified requests within a
+        </div>
 
-reasonable period, subject to applicable legal obligations
+      </div>
 
-and any necessary third-party processing.
+    </section>
 
-</p>
+    <section class="developer" id="developer">
 
-<h2>10. Contact Us</h2>
+      <div class="section-heading">
 
-<p>
+        <h2>Developer & Platform Integrations</h2>
 
-Compass Candle Co.<br>
+        <p>
 
-Email: compasscandlecola@gmail.com
+          Information about the digital tools and third-party platforms
 
-</p>
+          that may support our business operations.
 
-<h2>11. Policy Updates</h2>
+        </p>
 
-<p>
+      </div>
 
-We may update this policy when our application,
+      <div class="features">
 
-services, or data practices change. The latest version
+        <div class="feature">
 
-will be published on this page.
+          <h3>Social Media</h3>
 
-</p>
+          <p>
 
-<footer>
- 
-Compass Candle Co LLC
+            We are developing integrations for platforms such as
+
+            Facebook, Instagram, Threads, TikTok, Pinterest,
+
+            LinkedIn, and X, subject to platform approval and availability.
+
+          </p>
+
+        </div>
+
+        <div class="feature">
+
+          <h3>Business Automation</h3>
+
+          <p>
+
+            We plan to use automation technology, including n8n,
+
+            to help manage approved workflows, communications,
+
+            and business operations.
+
+          </p>
+
+        </div>
+
+        <div class="feature">
+
+          <h3>Privacy & Security</h3>
+
+          <p>
+
+            We aim to handle information responsibly and explain
+
+            how data is collected, used, stored, and managed
+
+            through our published policies.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <p class="developer-note">
+
+        Platform integrations are subject to individual platform
+
+        requirements, permissions, approvals, and actual configuration.
+
+        Listing a platform here does not mean an integration is
+
+        currently active or approved.
+
+      </p>
+
+    </section>
+
+    <section class="legal" id="legal">
+
+      <div class="section-heading">
+
+        <h2>Policies & Important Information</h2>
+
+        <p>
+
+          Transparency matters. Access our policies and learn how
+
+          we handle information and privacy-related requests.
+
+        </p>
+
+      </div>
+
+      <div class="legal-links">
+
+        <a href="privacy.html">Privacy Policy →</a>
+
+        <a href="terms.html">Terms of Service →</a>
+
+        <a href="data-deletion.html">Data Deletion Instructions →</a>
+
+        <a href="cookies.html">Cookie Policy →</a>
+
+      </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+      <div class="section-heading">
+
+        <h2>Contact Us</h2>
+
+        <p>Questions about Compass Candle Co. or our digital services?</p>
+
+      </div>
+
+      <p><strong>Compass Candle Co. LLC</strong></p>
+
+      <p>Email: <a href="mailto:compasscandlecola@gmail.com">compasscandlecola@gmail.com</a></p>
+
+      <p>We welcome questions, customer inquiries, and privacy-related requests.</p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <p><strong>COMPASS CANDLE CO. LLC</strong></p>
+
+    <p>© 2026 Compass Candle Co. LLC. All rights reserved.</p>
+
+    <p>
+
+      <a href="privacy.html">Privacy</a>
+
+      <a href="terms.html">Terms</a>
+
+      <a href="data-deletion.html">Data Deletion</a>
+
+      <a href="cookies.html">Cookies</a>
+
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
